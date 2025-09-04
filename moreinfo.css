@@ -1,0 +1,312 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Comfortaa', cursive;
+  transition: .5s ease-out;
+
+}
+
+:root {
+  --main-color: rgb(65, 100, 121);
+  --color: rgb(216, 232, 255);
+}
+
+body {
+  background: rgb(34, 60, 78);
+  overflow-x: hidden;
+  color: aliceblue;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 3cm;
+  position: sticky;
+}
+
+header {
+  width: 100%;
+}
+
+nav {
+  max-width: 93rem;
+  height: 80px;
+  background-color: rgba(23, 65, 79, 0.2);
+  margin: 5px auto;
+  border-radius: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
+
+.logo {
+  margin-left: 20px;
+  margin-bottom: 30px;
+}
+
+.navigation {
+  margin-right: 30px;
+  margin-bottom: 30px;
+}
+
+.navigation a {
+  margin: 0 5px;
+  text-decoration: none;
+  margin-left: 50px;
+  color: white;
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+
+
+.navigation a:hover {
+
+  background: rgba(255, 255, 255, 0.2);
+
+  color: var(--main-color);
+}
+
+.searchbox {
+  position: relative;
+}
+
+.header input {
+  width: 150px;
+  height: 30px;
+  padding: 10px 0px 10px 20px;
+  border-radius: 20px;
+  border: solid 1px #333;
+  transition: all .2s ease-in-out;
+  outline: none;
+  opacity: .5;
+  margin-left: 30px;
+}
+
+.header input:focus {
+  opacity: 1;
+  width: 200px;
+}
+
+.welcome {
+  position: absolute;
+  font-size: 40px;
+  margin-top: 600px;
+  margin-left: 50px;
+  color: rgb(205, 231, 255);
+  text-shadow: 2px 2px 2px rgb(52, 58, 90);
+}
+
+.welcome span {
+  font-size: 50px;
+  color: rgb(64, 93, 126);
+  text-shadow: 2px 2px 2px rgb(56, 76, 91);
+}
+
+.fish {
+  position: absolute;
+  font-size: 25px;
+  margin-top: 670px;
+  margin-left: 53px;
+  color: rgb(205, 231, 255);
+  text-shadow: 2px 2px 2px rgb(52, 58, 90);
+}
+
+.bgpic {
+  background-size: cover;
+  height: 90vh;
+  width: 100vw;
+  overflow: hidden;
+}
+
+.bgpic img {
+  width: 100%;
+}
+
+.colorg .bgpic {
+  background-image: linear-gradient(to top, rgba(25, 39, 68, 255), rgba(25, 50, 68, 255), transparent);
+}
+
+.thrid-sect {
+  width: 100%;
+  height: 30rem;
+  display: flex;
+}
+
+.thrid-sect .left {
+  width: 100%;
+  height: 100%;
+}
+
+.thrid-sect .left img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  padding: 30px;
+  border-radius: 50px;
+}
+
+.thrid-sect .right {
+  width: 100%;
+}
+
+.thrid-sect .right h1 {
+  color: white;
+  margin: 30px 20px;
+  letter-spacing: 2px;
+  font-size: 1.5rem;
+  font-weight: lighter;
+  pointer-events: none;
+  padding-top: 5em;
+  text-shadow: 1px 2px 1px rgb(25, 53, 58);
+}
+
+.thrid-sect .right p {
+  color: rgba(255, 255, 255, 0.751);
+  margin: 35px 20px;
+  text-align: justify;
+  font-size: 0.9rem;
+  transition-delay: 0.5s;
+  pointer-events: none;
+  text-shadow: 1px 2px 1px rgb(25, 53, 58);
+  line-height: 30px;
+}
+
+.thrid-sect .right a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--colorcolor);
+  font-size: 0.8rem;
+  padding: 9px 15px;
+  border-radius: 20px;
+  border: 1px solid var(--color);
+  text-shadow: 1px 1px 3px rgb(70, 111, 118);
+  letter-spacing: 7px;
+}
+
+.thrid-sect .right a:hover {
+  background: white;
+  border: 1px solid white;
+  color: rgb(30, 31, 68);
+
+}
+
+.fourth-sect {
+  width: 100%;
+  height: 30rem;
+  display: flex;
+
+}
+
+.fourth-sect .left {
+  height: 100%;
+  width: 100%;
+}
+
+.fourth-sect .left h1 {
+  color: white;
+  margin: 30px 20px;
+  letter-spacing: 2px;
+  font-size: 1.5rem;
+  font-weight: lighter;
+  pointer-events: none;
+  margin-left: 9em;
+  padding-top: 5em;
+  text-shadow: 1px 2px 1px rgb(25, 53, 58);
+}
+
+.fourth-sect .left p {
+  color: rgba(255, 255, 255, 0.751);
+  margin: 35px 20px;
+  margin-left: 15em;
+  text-align: justify;
+  font-size: 0.9rem;
+  transition-delay: 0.5s;
+  pointer-events: none;
+  text-shadow: 1px 2px 1px rgb(25, 53, 58);
+}
+
+.fourth-sect .right {
+  height: 100%;
+  width: 100%;
+}
+
+.fourth-sect .left a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--color);
+  font-size: 0.8rem;
+  padding: 9px 15px;
+  letter-spacing: 7px;
+  border-radius: 20px;
+  border: 1px solid var(--color);
+  text-shadow: 1px 1px 3px rgb(70, 111, 118);
+  margin-left: 17em;
+}
+
+.fourth-sect .left a:hover {
+  background: white;
+  border: 1px solid white;
+  color: rgb(30, 31, 68);
+
+}
+
+.fourth-sect p {
+  line-height: 30px;
+}
+
+.fourth-sect .right {
+  width: 100%;
+  height: 100%;
+}
+
+.fourth-sect .right img {
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+  padding: 30px;
+  border-radius: 50px;
+}
+
+.dive {
+  margin: 0;
+}
+
+.dive img {
+  width: 101.1%;
+}
+
+.footer {
+  background-color: rgb(46, 80, 104);
+  width: 101.1%;
+  height: 150px;
+  scale: 100px;
+  text-align: center;
+}
+
+.social img {
+  margin-top: 30px;
+  justify-content: center;
+  padding: 10px;
+  width: 70px;
+}
+
+.social img .discord {
+  width: 90px;
+}
+
+.fnavi a {
+  margin: 0 20px;
+  text-decoration: none;
+  color: white;
+  text-shadow: 2px 2px 2px rgb(17, 38, 50);
+}
+
+.fnavi a:hover {
+  color: var(--main-color);
+}
